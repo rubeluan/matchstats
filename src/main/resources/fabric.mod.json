@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "matchstats",
+  "version": "${version}",
+  "name": "Match Stats",
+  "description": "Shows a stats screen after a PvP fight and keeps a history of your recent matches.",
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.matchstats.MatchStatsClient"
+    ],
+    "modmenu": [
+      "com.matchstats.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "matchstats.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

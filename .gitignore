@@ -1,0 +1,22 @@
+# Build output
+build/
+.gradle/
+run/
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Local helper scripts and their logs (paths only valid on one PC)
+/build.bat
+/inspect.bat
+/inspect.ps1
+/install-claude-code.bat
+/start-claude-code.bat
+/*-log.txt

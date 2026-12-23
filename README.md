@@ -24,7 +24,9 @@ Some stats, such as damage blocked, are estimates.
 
 ## Install
 
-Build the mod (see below), then put `matchstats-1.0.0.jar` in your Minecraft `mods` folder along with Fabric API.
+1. Install [Fabric Loader](https://fabricmc.net/use/installer/) for Minecraft 26.3.
+2. Download the Match Stats jar from the [latest release](https://github.com/rubeluan/matchstats/releases/latest).
+3. Put it in your Minecraft `mods` folder along with [Fabric API](https://modrinth.com/mod/fabric-api).
 
 ## Default keys
 

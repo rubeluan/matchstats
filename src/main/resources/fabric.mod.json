@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "Match Stats",
   "description": "Shows a stats screen after a PvP fight and keeps a history of your recent matches.",
-  "license": "All-Rights-Reserved",
+  "license": "MIT",
   "environment": "client",
   "entrypoints": {
     "client": [

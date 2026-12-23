@@ -68,4 +68,4 @@ Settings, history, records and server icons are stored in `config/matchstats/` i
 
 ## License
 
-All rights reserved.
+Match Stats is open source under the [MIT License](LICENSE).
